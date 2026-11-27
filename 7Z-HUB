@@ -1,3 +1,4 @@
+return (function()
     local _A = "oIqE8XSa4FWfLc7i/mjJAZxGTdrVBUzkNM5uyevDb+g13Rp9CQPhlOs2HK0tYn6w"
     local _P = [==[
 9INH0KSN3QdzCvH+LG1aWLUMFNvuKfNOxIE6XpE3uqlAVgvDItGb5RNBVNdqXH6EZ0/T1qqpv31jJs4POiPmNFXe+dyR0clWnDYBxNUWDM59bBC0hEAbM5Hh
