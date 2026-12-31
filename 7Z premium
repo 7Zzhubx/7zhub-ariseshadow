@@ -1,4 +1,4 @@
--- 7Z Premium (Protected Universal Build)
+-- 7Z Premium 
 return (function(_a,_k,_p,_l,_s,_st,_c)
 local _b=bit32 and bit32.bxor or function(x,y)local r,m=0,1 while x>0 or y>0 do local a,b=x%2,y%2 if a~=b then r=r+m end x=(x-a)/2 y=(y-b)/2 m=m*2 end return r end
 local _m={} for _i=1,#_a do _m[string.byte(_a,_i)]=_i-1 end
